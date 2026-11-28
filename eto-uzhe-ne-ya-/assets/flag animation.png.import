@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c41nx4cwng4nu"
-path="res://.godot/imported/15.png-81acf7c92be72d573e3c15876572ac7a.ctex"
+uid="uid://baxkvc2tif0dl"
+path="res://.godot/imported/flag animation.png-46167610951eb30095556578fbb0cba0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/tileset/3 Objects/Bushes/15.png"
-dest_files=["res://.godot/imported/15.png-81acf7c92be72d573e3c15876572ac7a.ctex"]
+source_file="res://assets/flag animation.png"
+dest_files=["res://.godot/imported/flag animation.png-46167610951eb30095556578fbb0cba0.ctex"]
 
 [params]
 
