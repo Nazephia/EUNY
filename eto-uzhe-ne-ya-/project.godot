@@ -11,13 +11,19 @@ config_version=5
 [application]
 
 config/name="eto-uzhe-ne-ya/"
+run/main_scene="uid://dch6sbcdc5q5h"
 config/features=PackedStringArray("4.7", "Forward Plus")
-config/icon="res://icon.svg"
+config/icon="res://icon.png"
 
 [display]
 
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+
+[global_group]
+
+player="Grupo para la clase de Character y derivados"
+traps="Grupo dedicado a las trampas."
 
 [physics]
 
