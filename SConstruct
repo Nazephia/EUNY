@@ -14,6 +14,10 @@ env.Append(CPPPATH=["src/"])
 # Collects C++ sources from the 'src' folder and its class directories.
 sources = Glob("src/*.cpp") + Glob("src/*/*.cpp")
 
+# Release builds avoid emitting debug data and enable basic optimizations.
+if env["target"] == "template_release":
+    env.Append(CCFLAGS=["-O3", "-DNDEBUG"])
+
 # The filename for the dynamic library for this GDExtension.
 # $SHLIBPREFIX is a platform specific prefix for the dynamic library ('lib' on Unix, '' on Windows).
 # $SHLIBSUFFIX is the platform specific suffix for the dynamic library (for example '.dll' on Windows).

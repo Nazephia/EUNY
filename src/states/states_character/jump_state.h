@@ -5,7 +5,7 @@ class JumpState : public CharacterMovementState {
 public:
     void enter(Character *character) override {
         if (character->get_animated_sprite()) {
-            character->get_animated_sprite()->play("jump");
+            character->get_animated_sprite()->play("Jump");
         }
     }
 
