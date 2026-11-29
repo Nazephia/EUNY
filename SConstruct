@@ -34,7 +34,7 @@ lib_filename = "{}euny{}{}".format(env.subst('$SHLIBPREFIX'), env["suffix"], env
 # The output goes inside the Godot project folder so the .gdextension can
 # reference it with res://.
 library = env.SharedLibrary(
-    "eto-uzhe-ne-ya-/bin/{}".format(lib_filename),
+    "euny/bin/{}".format(lib_filename),
     source=sources,
 )
 

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://iuybdd0aae78"]
+
+[ext_resource type="Texture2D" uid="uid://baxkvc2tif0dl" path="res://assets/flag animation.png" id="1_g1imw"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n3khc"]
+atlas = ExtResource("1_g1imw")
+region = Rect2(0, 0, 41, 60)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_next_level"]
+size = Vector2(41, 60)
+
+[node name="NextLevel" type="NextLevel" unique_id=1083536789]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1083536790]
+texture = SubResource("AtlasTexture_n3khc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1083536791]
+shape = SubResource("RectangleShape2D_next_level")

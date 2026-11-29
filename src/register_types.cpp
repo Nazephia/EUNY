@@ -11,6 +11,7 @@
 #include "traps/flying_spikes.h"
 #include "traps/dart/dart.h"
 #include "traps/dart/dart_launcher.h"
+#include "levels/next_level.h"
 
 
 using namespace godot;
@@ -30,6 +31,7 @@ void initialize_euny_module(ModuleInitializationLevel p_level) {
 	GDREGISTER_CLASS(FlyingSpikes);
 	GDREGISTER_CLASS(Dart);
 	GDREGISTER_CLASS(DartLauncher);
+	GDREGISTER_CLASS(NextLevel);
 }
 
 void uninitialize_euny_module(ModuleInitializationLevel p_level) {
