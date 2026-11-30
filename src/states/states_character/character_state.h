@@ -42,6 +42,7 @@ protected:
         godot::Vector2 velocity = character->get_velocity();
         velocity.y = character->get_jump_velocity();
         character->set_velocity(velocity);
+        character->play_jump_sound();
         character->get_state_machine()->change_state("jump");
         return true;
     }
@@ -53,5 +54,4 @@ public:
         update_horizontal_velocity(character, delta);
     }
 };
-
 

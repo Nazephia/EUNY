@@ -14,6 +14,8 @@ Character::Character(){
 	jump_velocity = -320.0;
 	gravity = godot::ProjectSettings::get_singleton()->get_setting("physics/2d/default_gravity");
 	animated_sprite = nullptr;
+	jump_audio = nullptr;
+	hurt_audio = nullptr;
 	state_machine = new StateMachine(this);
 }
 
@@ -23,6 +25,8 @@ Character::~Character(){
 
 void Character::_ready(){
 	animated_sprite = get_node<godot::AnimatedSprite2D>("AnimatedSprite2D");
+	jump_audio = godot::Object::cast_to<godot::AudioStreamPlayer>(get_node_or_null("JumpAudio"));
+	hurt_audio = godot::Object::cast_to<godot::AudioStreamPlayer>(get_node_or_null("HurtAudio"));
 	state_machine->add_state("idle", new IdleState());
 	state_machine->add_state("walk", new WalkState());
 	state_machine->add_state("jump", new JumpState());
@@ -70,6 +74,7 @@ void Character::_physics_process(double delta) {
 }
 
 void Character::respawn(){
+	play_hurt_sound();
 	set_global_position(spawn_position);
 	set_velocity(godot::Vector2(0,0));
 
@@ -80,6 +85,19 @@ void Character::respawn(){
 		}
 }
 
+void Character::play_jump_sound() {
+	if (jump_audio) {
+		jump_audio->stop();
+		jump_audio->play();
+	}
+}
+
+void Character::play_hurt_sound() {
+	if (hurt_audio) {
+		hurt_audio->stop();
+		hurt_audio->play();
+	}
+}
 
 // Metodos Get y Set para las variables privadas
 double Character::get_speed() const { return speed; }

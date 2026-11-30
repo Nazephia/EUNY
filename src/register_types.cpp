@@ -12,6 +12,9 @@
 #include "traps/dart/dart.h"
 #include "traps/dart/dart_launcher.h"
 #include "levels/next_level.h"
+#include "gui/pause_menu.h"
+#include "gui/main_menu.h"
+#include "gui/music_manager.h"
 
 
 using namespace godot;
@@ -32,6 +35,9 @@ void initialize_euny_module(ModuleInitializationLevel p_level) {
 	GDREGISTER_CLASS(Dart);
 	GDREGISTER_CLASS(DartLauncher);
 	GDREGISTER_CLASS(NextLevel);
+	GDREGISTER_CLASS(PauseMenu);
+	GDREGISTER_CLASS(MainMenu);
+	GDREGISTER_CLASS(MusicManager);
 }
 
 void uninitialize_euny_module(ModuleInitializationLevel p_level) {

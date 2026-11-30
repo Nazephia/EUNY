@@ -1,0 +1,209 @@
+[gd_scene format=3 uid="uid://briqi7johq7nc"]
+
+[ext_resource type="FontFile" uid="uid://cticaqcrw36jx" path="res://assets/fonts/Minecraft.ttf" id="1_tloet"]
+[ext_resource type="Texture2D" uid="uid://c5uoxr2mafspw" path="res://assets/characters/1 Pink_Monster/Pink_Monster_Idle_4.png" id="2_n1au2"]
+[ext_resource type="Texture2D" uid="uid://hqc5cqp6s03r" path="res://assets/characters/2 Owlet_Monster/Owlet_Monster_Idle_4.png" id="2_puu27"]
+[ext_resource type="Texture2D" uid="uid://dxp28ss67swwi" path="res://assets/characters/3 Dude_Monster/Dude_Monster_Idle_4.png" id="3_ldf4l"]
+[ext_resource type="VideoStream" uid="uid://ckjqxr3g2a2de" path="res://assets/video/main_scene_bg.ogv" id="3_puu27"]
+[ext_resource type="AudioStreamMP3" path="res://assets/sounds/accept.mp3" id="4_accept"]
+[ext_resource type="AudioStreamMP3" path="res://assets/sounds/Hero_of_the_Arcade.mp3" id="5_hero"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2po15"]
+atlas = ExtResource("2_puu27")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n1au2"]
+atlas = ExtResource("2_puu27")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ldf4l"]
+atlas = ExtResource("2_puu27")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ernlx"]
+atlas = ExtResource("2_puu27")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_n3khc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2po15")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n1au2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ldf4l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ernlx")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ow8ru"]
+atlas = ExtResource("2_n1au2")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cowhl"]
+atlas = ExtResource("2_n1au2")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ccq02"]
+atlas = ExtResource("2_n1au2")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_avim5"]
+atlas = ExtResource("2_n1au2")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2shn2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ow8ru")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cowhl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ccq02")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_avim5")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kmsoq"]
+atlas = ExtResource("3_ldf4l")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_21j1i"]
+atlas = ExtResource("3_ldf4l")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_smwac"]
+atlas = ExtResource("3_ldf4l")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_83eyk"]
+atlas = ExtResource("3_ldf4l")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vitib"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kmsoq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_21j1i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_smwac")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_83eyk")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 8.0
+}]
+
+[node name="MainScene" type="MainMenu" unique_id=541132575]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=2042133776]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 400
+theme_override_constants/margin_top = 110
+theme_override_constants/margin_right = 400
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="MarginContainer" unique_id=2035606148]
+position = Vector2(571, 258)
+scale = Vector2(4, 4)
+sprite_frames = SubResource("SpriteFrames_n3khc")
+frame_progress = 0.23789044
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="MarginContainer" unique_id=39814131]
+position = Vector2(454, 259)
+scale = Vector2(4, 4)
+sprite_frames = SubResource("SpriteFrames_2shn2")
+frame_progress = 0.6537957
+
+[node name="AnimatedSprite2D3" type="AnimatedSprite2D" parent="MarginContainer" unique_id=1021052830]
+position = Vector2(684, 257)
+scale = Vector2(4, 4)
+sprite_frames = SubResource("SpriteFrames_vitib")
+frame_progress = 0.90193444
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1504114554]
+layout_mode = 2
+alignment = 1
+
+[node name="Play" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1529374438]
+layout_mode = 2
+focus_neighbor_top = NodePath("../Quit")
+focus_neighbor_bottom = NodePath("../Settings")
+theme_override_fonts/font = ExtResource("1_tloet")
+text = "Jugar
+"
+
+[node name="Settings" type="Button" parent="MarginContainer/VBoxContainer" unique_id=101400699]
+layout_mode = 2
+focus_neighbor_top = NodePath("../Play")
+focus_neighbor_bottom = NodePath("../Quit")
+theme_override_fonts/font = ExtResource("1_tloet")
+text = "Ajustes"
+
+[node name="Quit" type="Button" parent="MarginContainer/VBoxContainer" unique_id=428316861]
+layout_mode = 2
+focus_neighbor_top = NodePath("../Settings")
+focus_neighbor_bottom = NodePath("../Play")
+theme_override_fonts/font = ExtResource("1_tloet")
+text = "Salir
+"
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer" unique_id=137296776]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer2" unique_id=1717119507]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.012617188, 0.012617188, 0.012617188, 1)
+theme_override_fonts/font = ExtResource("1_tloet")
+theme_override_font_sizes/font_size = 90
+text = "EUNY"
+horizontal_alignment = 1
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=325615998]
+z_index = -1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stream = ExtResource("3_puu27")
+autoplay = true
+loop = true
+
+[node name="HeroMusic" type="AudioStreamPlayer" parent="." unique_id=325615999]
+stream = ExtResource("5_hero")
+autoplay = true
+
+[node name="AcceptAudio" type="AudioStreamPlayer" parent="." unique_id=325616000]
+stream = ExtResource("4_accept")

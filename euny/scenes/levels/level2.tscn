@@ -8,8 +8,6 @@
 [ext_resource type="PackedScene" uid="uid://dbk6jag163fg6" path="res://scenes/traps/proximity/fallingfloor_trap.tscn" id="6_sqrei"]
 [ext_resource type="Texture2D" uid="uid://6a70tpeexrum" path="res://assets/tileset/Tileset.png" id="7_yhrca"]
 [ext_resource type="Texture2D" uid="uid://b66okuxp1m6qe" path="res://assets/tileset/Platform and andamios.png" id="8_4eecq"]
-[ext_resource type="PackedScene" uid="uid://dedi8m4bbdqjo" path="res://scenes/traps/dart/dart.tscn" id="9_b3p8y"]
-[ext_resource type="Texture2D" uid="uid://ddait0wbald22" path="res://assets/tileset/Launchables/DartLauncher.png" id="10_bxuut"]
 [ext_resource type="PackedScene" uid="uid://d0741jasxnxp7" path="res://scenes/traps/spikes/flying_spikes.tscn" id="11_g04qb"]
 [ext_resource type="PackedScene" uid="uid://dd1xpbckhaepl" path="res://scenes/characters/main/character.tscn" id="12_ida7w"]
 
@@ -35,10 +33,6 @@ size = Vector2(18, 14)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5ntmo"]
 size = Vector2(41.98976, 6.9996643)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_n3khc"]
-atlas = ExtResource("10_bxuut")
-region = Rect2(76, 661, 241, 249)
 
 [node name="Main template world" unique_id=2066714845 instance=ExtResource("1_8i1lk")]
 
@@ -110,26 +104,7 @@ position = Vector2(-66.00513, -41.499817)
 scale = Vector2(0.9999999, 0.9999999)
 shape = SubResource("RectangleShape2D_5ntmo")
 
-[node name="DartLauncher" type="DartLauncher" parent="WallsLayer" index="7" unique_id=2053570366]
-dart_scene = ExtResource("9_b3p8y")
-position = Vector2(1082, 302)
-scale = Vector2(-1, 1)
-
-[node name="Sprite2D" type="Sprite2D" parent="WallsLayer/DartLauncher" index="0" unique_id=379163728]
-position = Vector2(-0.12500429, -2.8750038)
-scale = Vector2(0.117219955, 0.10341368)
-texture = SubResource("AtlasTexture_n3khc")
-
-[node name="Marker2D" type="Marker2D" parent="WallsLayer/DartLauncher" index="1" unique_id=1078382067]
-position = Vector2(11, -3)
-rotation = 3.1385765
-
-[node name="RayCast2D" type="RayCast2D" parent="WallsLayer/DartLauncher" index="2" unique_id=1689324051]
-position = Vector2(10, -3)
-rotation = 3.1415834
-target_position = Vector2(-143.99994, -7.0013123)
-
-[node name="FlyingSpikes" parent="WallsLayer" index="8" unique_id=1727644228 instance=ExtResource("11_g04qb")]
+[node name="FlyingSpikes" parent="WallsLayer" index="7" unique_id=1727644228 instance=ExtResource("11_g04qb")]
 position = Vector2(598, 402)
 
 [node name="RayCast2D" parent="WallsLayer/FlyingSpikes" index="0" unique_id=1024999306]
