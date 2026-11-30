@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://iuybdd0aae78"]
+
+[ext_resource type="Texture2D" uid="uid://baxkvc2tif0dl" path="res://assets/flag animation.png" id="1_g1imw"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n3khc"]
+atlas = ExtResource("1_g1imw")
+region = Rect2(0, 0, 41, 60)
+
+[node name="Sprite2D" type="Sprite2D" unique_id=1083536789]
+texture = SubResource("AtlasTexture_n3khc")

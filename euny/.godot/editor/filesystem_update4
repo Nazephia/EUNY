@@ -1,0 +1,10 @@
+res://scenes/levels/level3.tscn
+res://scenes/levels/level2.tscn
+res://scenes/characters/main/character.tscn
+res://euny.gdextension
+res://scenes/objectes/flag.tscn
+res://scenes/traps/proximity/fallingfloor_trap.tscn
+res://scenes/traps/spikes/flying_spikes.tscn
+res://scenes/traps/spikes/spikes.tscn
+res://scenes/world/main template world/main_template_world.tscn
+res://scenes/levels/level1.tscn

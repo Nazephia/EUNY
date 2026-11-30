@@ -1,0 +1,17 @@
+res://scenes/characters/character_player/glitch.tscn::c2afcaaaefaf6bb0451c2d8515cc725d::1796006757::res://.godot/exported/133200997/export-958e2ffd16284ab1c4c2a2592b6f8bb3-glitch.scn
+res://scenes/characters/character_player/jugger.tscn::0cb326d1288b4918e21116acedd76220::1796006757::res://.godot/exported/133200997/export-b10889c4772b8ecc9928af7188455fd4-jugger.scn
+res://scenes/characters/character_player/scout.tscn::c57ccce5f7ac9f487e668b53848c1e1f::1796006757::res://.godot/exported/133200997/export-75302f9284234fa34ffa567b1ff59671-scout.scn
+res://scenes/characters/main/character.tscn::0dd9234d678dc9de7be4e6682ffe2c71::1796006757::res://.godot/exported/133200997/export-ff3db6cd84f2360053f031258b4846cf-character.scn
+res://scenes/levels/level1.tscn::c480741a15d5dfced11cbe4b7128d8bc::1796006940::res://.godot/exported/133200997/export-66aca7f1013bed41b50055b308d9ad3d-level1.scn
+res://scenes/traps/dart/dart.tscn::f32d9b76b4a2e1fc3af9b38e0da63743::1796006757::res://.godot/exported/133200997/export-c03fb15ece1ac2ae0897291d7d2b7e78-dart.scn
+res://scenes/traps/dart/dart_launcher.tscn::4ef648bddc3ee413c7ab2be4370a8317::1796006757::res://.godot/exported/133200997/export-04d61ae873947575e5870da0f0e0efd7-dart_launcher.scn
+res://scenes/traps/proximity/fallingfloor_trap.tscn::4cb204aaac8046520d0c34c545a33319::1796006757::res://.godot/exported/133200997/export-8aca1ae52da1c66b4ef00b714e03b0b7-fallingfloor_trap.scn
+res://scenes/traps/spikes/flying_spikes.tscn::670facfc39ed53fde7a8dc773857054f::1796006757::res://.godot/exported/133200997/export-957e96a6e7abbaf046cd4429d0f80c83-flying_spikes.scn
+res://scenes/traps/spikes/spikes.tscn::8022b932ae5d3786313dd54bf9a132c4::1796006757::res://.godot/exported/133200997/export-2045634bbdf435fb63a16ab83442a154-spikes.scn
+res://scenes/world/main template world/main_template_world.tscn::860f95f1cf0e9b89e4dbb6457c4320cc::1796006757::res://.godot/exported/133200997/export-06acbfd3af6fc528d2fb3bfc1f88c415-main_template_world.scn
+res://scenes/GUI/main_scene.tscn::33a1f78088cf99a93aa521e70c07b593::1796006757::res://.godot/exported/133200997/export-ba2fdc7209205b9afbdea347cefa2d3b-main_scene.scn
+res://scenes/GUI/menu.tscn::fbda79f1184a77e273a78dcdf6b4f9eb::1796006757::res://.godot/exported/133200997/export-d839b2e013dee358d0ce400a94bd08c0-menu.scn
+res://scenes/GUI/music_manager.tscn::c87df3f7db8a76658a14233607bc5170::1796006757::res://.godot/exported/133200997/export-d6b591b90ccba0a9c983025f155a16fd-music_manager.scn
+res://scenes/levels/level2.tscn::b997d803aa739dfe02d51085e0c048a4::1796006757::res://.godot/exported/133200997/export-8706f32c05f13a45b8e02f8bad895f1e-level2.scn
+res://scenes/levels/level3.tscn::cb1cd142f556c8dc69dc6a43c119da60::1796006757::res://.godot/exported/133200997/export-d7d11173bd3b60e4b18bdf6d6f78785d-level3.scn
+res://scenes/objectes/flag.tscn::76f9f3f1ead0fc58afd991361c87ef11::1796006757::res://.godot/exported/133200997/export-42db6efce55808c1ea797e74f78ba31a-flag.scn
