@@ -4,6 +4,7 @@
 #include <godot_cpp/core/class_db.hpp>
 #include <godot_cpp/classes/project_settings.hpp>
 #include <godot_cpp/classes/animated_sprite2d.hpp>
+#include <godot_cpp/classes/audio_stream_player.hpp>
 
 class StateMachine;
 
@@ -15,6 +16,8 @@ class Character : public godot::CharacterBody2D {
 	double jump_velocity;
 	double gravity;
 	godot::AnimatedSprite2D *animated_sprite;
+	godot::AudioStreamPlayer *jump_audio;
+	godot::AudioStreamPlayer *hurt_audio;
 	StateMachine *state_machine;
 	godot::Vector2 spawn_position;
 
@@ -29,6 +32,8 @@ class Character : public godot::CharacterBody2D {
 	virtual void _physics_process(double delta) override;
 	virtual void _ready() override;
 	void respawn();
+	void play_jump_sound();
+	void play_hurt_sound();
 
 	// Metodos Get y Set para las variables privadas
 	double get_speed() const;

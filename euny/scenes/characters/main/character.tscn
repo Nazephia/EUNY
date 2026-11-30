@@ -3,6 +3,8 @@
 [ext_resource type="Texture2D" uid="uid://hqc5cqp6s03r" path="res://assets/characters/2 Owlet_Monster/Owlet_Monster_Idle_4.png" id="1_hjok7"]
 [ext_resource type="Texture2D" uid="uid://gswicuufmeua" path="res://assets/characters/2 Owlet_Monster/Owlet_Monster_Walk_6.png" id="2_amgjn"]
 [ext_resource type="Texture2D" uid="uid://dj4autlrj0hrk" path="res://assets/characters/2 Owlet_Monster/Owlet_Monster_Jump_8.png" id="3_jump"]
+[ext_resource type="AudioStreamMP3" path="res://assets/sounds/jump.mp3" id="4_jump_audio"]
+[ext_resource type="AudioStreamMP3" path="res://assets/sounds/hurt.mp3" id="5_hurt_audio"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_amgjn"]
 atlas = ExtResource("1_hjok7")
@@ -165,3 +167,9 @@ frame_progress = 0.8137201
 visible = false
 position = Vector2(-0.5, 3)
 shape = SubResource("RectangleShape2D_fv7a3")
+
+[node name="JumpAudio" type="AudioStreamPlayer" parent="." unique_id=101284572]
+stream = ExtResource("4_jump_audio")
+
+[node name="HurtAudio" type="AudioStreamPlayer" parent="." unique_id=101284573]
+stream = ExtResource("5_hurt_audio")

@@ -66,7 +66,9 @@ texture_region_size = Vector2i(32, 32)
 5:3/0 = 0
 3:0/0 = 0
 1:5/0 = 0
+1:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
 0:5/0 = 0
+0:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
 
 [sub_resource type="TileSet" id="TileSet_n3khc"]
 physics_layer_0/collision_layer = 1

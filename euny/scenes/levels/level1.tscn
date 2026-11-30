@@ -7,26 +7,25 @@
 [ext_resource type="PackedScene" uid="uid://iuybdd0aae78" path="res://scenes/objectes/flag.tscn" id="4_nfihu"]
 [ext_resource type="PackedScene" uid="uid://dbk6jag163fg6" path="res://scenes/traps/proximity/fallingfloor_trap.tscn" id="5_1seuy"]
 [ext_resource type="PackedScene" uid="uid://d2b264153v7n7" path="res://scenes/levels/level2.tscn" id="5_5ntmo"]
+[ext_resource type="PackedScene" uid="uid://c2dkv7xmljc43" path="res://scenes/traps/spikes/spikes.tscn" id="5_dywbp"]
 [ext_resource type="Texture2D" uid="uid://6a70tpeexrum" path="res://assets/tileset/Tileset.png" id="6_2r1tl"]
-[ext_resource type="PackedScene" uid="uid://dedi8m4bbdqjo" path="res://scenes/traps/dart/dart.tscn" id="8_5ntmo"]
-[ext_resource type="Texture2D" uid="uid://ddait0wbald22" path="res://assets/tileset/Launchables/DartLauncher.png" id="9_nkeig"]
+[ext_resource type="Texture2D" uid="uid://cdjhm7l8ugi37" path="res://assets/tileset/3 Objects/Other/Box.png" id="10_5ntmo"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_4tcl0"]
 load_path = "res://.godot/imported/Background.png-2a944ffe78f8b7b8b340fa221a31ae8a.ctex"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_8a7m2"]
 atlas = ExtResource("6_2r1tl")
-region = Rect2(0, 0, 64, 96)
+region = Rect2(22, 0, 32, 96)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1seuy"]
-size = Vector2(63, 18)
+size = Vector2(53, 8)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2r1tl"]
 size = Vector2(66, 21)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_n3khc"]
-atlas = ExtResource("9_nkeig")
-region = Rect2(76, 661, 241, 249)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n3khc"]
+size = Vector2(30, 24)
 
 [node name="Main template world" unique_id=2066714845 instance=ExtResource("1_x6ivy")]
 
@@ -45,45 +44,64 @@ texture = ExtResource("3_dywbp")
 
 [node name="Flag" parent="BackgroundLayer" parent_id_path=PackedInt32Array(1641985731) index="3" unique_id=1156451509 instance=ExtResource("4_nfihu")]
 next_level_scene = ExtResource("5_5ntmo")
-position = Vector2(1112, 420)
+position = Vector2(1000, 501)
+
+[node name="Node2D" parent="BackgroundLayer" parent_id_path=PackedInt32Array(1641985731) index="4" unique_id=911536316 instance=ExtResource("5_dywbp")]
+position = Vector2(276, 587)
 
 [node name="WallsLayer" parent="." index="1" unique_id=1403615432]
-tile_map_data = PackedByteArray("AAABABIAAgACAAAAAAABABYAAgABAAUAAAABABgAAgABAAUAAAABABoAAgABAAUAAAABABwAAgABAAUAAAABAB4AAgABAAUAAAABACAAAgABAAUAAAABABQAAgACAAEAAAD//xIAAgABAAAAAAD//xQAAgABAAEAAAD//xYAAgADAAAAAAD//xgAAgADAAAAAAD//xoAAgADAAAAAAD//xwAAgADAAAAAAD//x4AAgADAAAAAAD//yAAAgADAAAAAAADABsAAgABAAAAAAAFABsAAgABAAAAAAAHABsAAgABAAAAAAAJABsAAgABAAAAAAALABsAAgABAAAAAAANABsAAgABAAAAAAADAB0AAgABAAEAAAAFAB0AAgABAAEAAAAHAB0AAgABAAEAAAAJAB0AAgABAAEAAAALAB0AAgABAAEAAAANAB0AAgABAAEAAAANAB8AAgADAAAAAAAMAB8AAgADAAAAAAALAB8AAgADAAAAAAAKAB8AAgADAAAAAAAJAB8AAgADAAAAAAAIAB8AAgADAAAAAAAHAB8AAgADAAAAAAAGAB8AAgADAAAAAAAFAB8AAgADAAAAAAAEAB8AAgADAAAAAAADAB8AAgADAAAAAAAPABsAAgACAAAAAAAPAB0AAgACAAEAAAAPAB4AAgABAAUAAAAXABsAAgACAAAAAAAXAB0AAgADAAEAAAAXAB8AAgABAAUAAAAPAB8AAgABAAUAAAAeABoAAgAAAAAAAAAgABoAAgABAAAAAAAiABoAAgABAAAAAAAkABoAAgABAAAAAAAmABoAAgABAAAAAAAoABoAAgABAAAAAAAqABoAAgACAAAAAAAeABwAAgAAAAEAAAAeAB4AAgAAAAUAAAAeACAAAgAAAAUAAAAgABwAAgABAAEAAAAiABwAAgABAAEAAAAkABwAAgABAAEAAAAmABwAAgABAAEAAAAoABwAAgABAAEAAAAqABwAAgACAAEAAAAqAB4AAgABAAUAAAAqACAAAgABAAUAAAAgAB4AAgADAAAAAAAiAB4AAgADAAAAAAAkAB4AAgADAAAAAAAlAB4AAgADAAAAAAAmAB4AAgADAAAAAAAnAB4AAgADAAAAAAAoAB4AAgADAAAAAAAoAB8AAgADAAAAAAAoACAAAgADAAAAAAAnACAAAgADAAAAAAAmACAAAgADAAAAAAAlACAAAgADAAAAAAAkACAAAgADAAAAAAAjACAAAgADAAAAAAAiACAAAgADAAAAAAAhACAAAgADAAAAAAAgACAAAgADAAAAAAAuABgAAgAFAAEAAAA0ABcAAgAFAAEAAABBABQAAgAAAAAAAABDABQAAgABAAAAAABFABQAAgABAAAAAABHABQAAgABAAAAAABBABYAAgAAAAEAAABBABgAAgAAAAUAAABBABoAAgAAAAUAAABBABwAAgAAAAUAAABBAB4AAgAAAAUAAABBACAAAgAAAAUAAABDABYAAgABAAEAAABDABgAAgADAAAAAABDABoAAgADAAAAAABDABwAAgADAAAAAABDAB4AAgADAAAAAABDACAAAgADAAAAAABFABgAAgADAAAAAABFABoAAgADAAAAAABFABwAAgADAAAAAABFAB4AAgADAAAAAABFACAAAgADAAAAAABHACAAAgADAAAAAABJACAAAgADAAAAAABJAB4AAgADAAAAAABHAB4AAgADAAAAAABHABwAAgADAAAAAABJABwAAgADAAAAAABJABoAAgADAAAAAABHABoAAgADAAAAAABHABgAAgADAAAAAABJABgAAgADAAAAAABFABYAAgABAAEAAABHABYAAgABAAEAAABJABYAAgABAAEAAABJABQAAgABAAAAAAA6ABQAAgAFAAEAAABIABIAAgAAAAUAAABIABAAAgAAAAUAAABIAA4AAgAAAAUAAABIAAwAAgAAAAEAAABIAAoAAgAAAAAAAAAaABwAAgAFAAEAAAA=")
+tile_map_data = PackedByteArray("AAABABIAAgACAAAAAAABABwAAgABAAUAAAABAB4AAgABAAUAAAABACAAAgABAAUAAAD//xIAAgABAAAAAAD//xQAAgABAAEAAAD//xYAAgADAAAAAAD//xgAAgADAAAAAAD//xoAAgADAAAAAAD//xwAAgADAAAAAAD//x4AAgADAAAAAAD//yAAAgADAAAAAAADABsAAgABAAAAAAAFABsAAgABAAAAAAAHABsAAgABAAAAAAAJABsAAgABAAAAAAALABsAAgABAAAAAAANABsAAgABAAAAAAADAB0AAgABAAEAAAAFAB0AAgABAAEAAAAHAB0AAgABAAEAAAAJAB0AAgABAAEAAAALAB0AAgABAAEAAAANAB0AAgABAAEAAAANAB8AAgABAAIAAAAMAB8AAgABAAIAAAALAB8AAgABAAIAAAAKAB8AAgABAAIAAAAJAB8AAgABAAIAAAAIAB8AAgABAAIAAAAHAB8AAgABAAIAAAAGAB8AAgABAAIAAAAFAB8AAgABAAIAAAAEAB8AAgABAAIAAAADAB8AAgABAAIAAAAPABsAAgACAAAAAAAPAB0AAgACAAEAAAAPAB4AAgABAAUAAAAPAB8AAgABAAIAAAATABsAAgAAAAAAAAAZABsAAgABAAAAAAATAB0AAgAAAAEAAAATAB8AAgABAAIAAAAZAB8AAgABAAIAAAAZAB0AAgABAAEAAAAbABsAAgABAAAAAAAbAB0AAgABAAEAAAAbAB8AAgABAAIAAAAdABsAAgABAAAAAAAdAB0AAgABAAEAAAAdAB8AAgABAAIAAAAfABsAAgABAAAAAAAfAB0AAgABAAEAAAAfAB8AAgABAAIAAAARAB8AAgABAAEAAAARAB0AAgABAAAAAAAhABsAAgACAAAAAAAhAB0AAgABAAEAAAAhAB8AAgADAAIAAAAZABkAAgAFAAEAAAAqABwAAgAEAAAAAAAqAB4AAgAEAAEAAAAqACAAAgAEAAIAAAAvABkAAgAAAAAAAAAxABkAAgABAAAAAAAzABkAAgABAAAAAAAvABsAAgAAAAEAAAAvAB0AAgAAAAUAAAAvAB8AAgAAAAUAAAAxABsAAgABAAEAAAAzABsAAgABAAEAAAAxAB0AAgADAAAAAAAzAB0AAgADAAAAAAAzAB8AAgADAAAAAAAxAB8AAgADAAAAAAA1ABkAAgABAAAAAAA1ABsAAgABAAEAAAA1AB0AAgADAAAAAAA1AB8AAgADAAAAAAA3ABkAAgABAAAAAAA3ABsAAgABAAEAAAA3AB0AAgADAAAAAAA3AB8AAgADAAAAAAA5ABkAAgABAAAAAAA5ABsAAgABAAEAAAA5AB0AAgADAAAAAAA5AB8AAgADAAAAAAA7ABkAAgABAAAAAAA7ABsAAgABAAEAAAA7AB0AAgADAAAAAAA7AB8AAgADAAAAAAA9ABkAAgACAAAAAAA9ABsAAgADAAEAAAA9AB0AAgABAAUAAAA9AB8AAgABAAUAAAABABoAAgABAAUAAAABABgAAgABAAUAAAABABYAAgABAAUAAAABABQAAgADAAEAAAA=")
 
 [node name="FallingFloor" parent="WallsLayer" index="0" unique_id=1650113391 instance=ExtResource("5_1seuy")]
-position = Vector2(328, 473)
+position = Vector2(360, 473)
 
 [node name="Sprite2D" parent="WallsLayer/FallingFloor" index="0" unique_id=722602371]
+position = Vector2(16, -1)
+texture = SubResource("AtlasTexture_8a7m2")
+
+[node name="Sprite2D2" type="Sprite2D" parent="WallsLayer/FallingFloor" index="1" unique_id=1859051322]
+position = Vector2(-16, -1)
 texture = SubResource("AtlasTexture_8a7m2")
 
 [node name="CollisionShape2D" parent="WallsLayer/FallingFloor/Area2D" parent_id_path=PackedInt32Array(1650113391, 52068493) index="0" unique_id=1776547392]
-position = Vector2(3.5, -42)
+position = Vector2(3.5, -47)
 shape = SubResource("RectangleShape2D_1seuy")
 
 [node name="CollisionShape2D" parent="WallsLayer/FallingFloor/StaticBody2D" parent_id_path=PackedInt32Array(1650113391, 1347446722) index="0" unique_id=1069095740]
 position = Vector2(2, -38)
 shape = SubResource("RectangleShape2D_2r1tl")
 
-[node name="DartLauncher" type="DartLauncher" parent="WallsLayer" index="1" unique_id=2053570366]
-dart_scene = ExtResource("8_5ntmo")
-position = Vector2(1082, 302)
-scale = Vector2(-1, 1)
-
-[node name="Sprite2D" type="Sprite2D" parent="WallsLayer/DartLauncher" index="0" unique_id=379163728]
-position = Vector2(-0.12500429, -2.8750038)
-scale = Vector2(0.117219955, 0.10341368)
-texture = SubResource("AtlasTexture_n3khc")
-
-[node name="Marker2D" type="Marker2D" parent="WallsLayer/DartLauncher" index="1" unique_id=1078382067]
-position = Vector2(11, -3)
-rotation = 3.1385765
-
-[node name="RayCast2D" type="RayCast2D" parent="WallsLayer/DartLauncher" index="2" unique_id=1689324051]
-position = Vector2(10, -3)
-rotation = 3.1415834
-target_position = Vector2(-143.99994, -7.0013123)
-
 [node name="Character" parent="." index="2" unique_id=1295161105 instance=ExtResource("2_4tcl0")]
 position = Vector2(72, 542)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." index="3" unique_id=817438543]
+
+[node name="Box" type="Sprite2D" parent="StaticBody2D" index="0" unique_id=1501236689]
+position = Vector2(150, 548)
+texture = ExtResource("10_5ntmo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" index="1" unique_id=838559213]
+position = Vector2(150, 549)
+shape = SubResource("RectangleShape2D_n3khc")
+
+[node name="MenuHelp" type="Control" parent="." index="4" unique_id=161994818]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="MarginContainer" type="MarginContainer" parent="MenuHelp" index="0" unique_id=1830275736]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 245.0
+offset_right = 524.0
+offset_bottom = 434.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MenuHelp/MarginContainer" index="0" unique_id=988779823]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MenuHelp/MarginContainer/VBoxContainer" index="0" unique_id=1606358914]
+layout_mode = 2
+text = "EUNY"
 
 [editable path="WallsLayer/FallingFloor"]

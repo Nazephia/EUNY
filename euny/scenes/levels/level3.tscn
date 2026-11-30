@@ -1,0 +1,135 @@
+[gd_scene format=3 uid="uid://dvjh55q2jyy8q"]
+
+[ext_resource type="PackedScene" uid="uid://jyvvvhnljte8" path="res://scenes/world/main template world/main_template_world.tscn" id="1_world"]
+[ext_resource type="PackedScene" uid="uid://dd1xpbckhaepl" path="res://scenes/characters/main/character.tscn" id="2_character"]
+[ext_resource type="PackedScene" uid="uid://iuybdd0aae78" path="res://scenes/objectes/flag.tscn" id="3_flag"]
+[ext_resource type="PackedScene" uid="uid://c2dkv7xmljc43" path="res://scenes/traps/spikes/spikes.tscn" id="4_spikes"]
+[ext_resource type="PackedScene" uid="uid://dbk6jag163fg6" path="res://scenes/traps/proximity/fallingfloor_trap.tscn" id="5_falling_floor"]
+[ext_resource type="Texture2D" uid="uid://b66okuxp1m6qe" path="res://assets/tileset/Platform and andamios.png" id="6_platforms"]
+[ext_resource type="Texture2D" uid="uid://6a70tpeexrum" path="res://assets/tileset/Tileset.png" id="7_tileset"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_start"]
+size = Vector2(244, 36)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_floor"]
+atlas = ExtResource("7_tileset")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ledge"]
+atlas = ExtResource("6_platforms")
+region = Rect2(28, 72, 174, 58)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ledge"]
+size = Vector2(110, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_end"]
+size = Vector2(244, 36)
+
+[node name="Level3" type="Node2D" unique_id=1655066757]
+
+[node name="World" parent="." unique_id=221601161 instance=ExtResource("1_world")]
+
+[node name="Terrain" type="Node2D" parent="." unique_id=290789680]
+
+[node name="StartFloor" type="StaticBody2D" parent="Terrain" unique_id=2620273]
+position = Vector2(122, 570)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Terrain/StartFloor" unique_id=1704994974]
+position = Vector2(0, -2)
+shape = SubResource("RectangleShape2D_start")
+
+[node name="FloorTileLeft" type="Sprite2D" parent="Terrain/StartFloor" unique_id=856149628]
+position = Vector2(-96, -2)
+scale = Vector2(3, 1)
+texture = SubResource("AtlasTexture_floor")
+
+[node name="FloorTileRight" type="Sprite2D" parent="Terrain/StartFloor" unique_id=837613627]
+position = Vector2(0, -2)
+scale = Vector2(3, 1)
+texture = SubResource("AtlasTexture_floor")
+
+[node name="FloorTileEnd" type="Sprite2D" parent="Terrain/StartFloor" unique_id=982733388]
+position = Vector2(96, -2)
+scale = Vector2(3, 1)
+texture = SubResource("AtlasTexture_floor")
+
+[node name="Ledge1" type="StaticBody2D" parent="Terrain" unique_id=222664006]
+position = Vector2(320, 540)
+
+[node name="Sprite2D" type="Sprite2D" parent="Terrain/Ledge1" unique_id=1296543709]
+scale = Vector2(0.7, 0.7)
+texture = SubResource("AtlasTexture_ledge")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Terrain/Ledge1" unique_id=1659106575]
+position = Vector2(0, -14)
+shape = SubResource("RectangleShape2D_ledge")
+
+[node name="CrumblingBridge" parent="Terrain" unique_id=1411887995 instance=ExtResource("5_falling_floor")]
+position = Vector2(480, 540)
+
+[node name="Ledge3" type="StaticBody2D" parent="Terrain" unique_id=1489720731]
+position = Vector2(645, 510)
+
+[node name="Sprite2D" type="Sprite2D" parent="Terrain/Ledge3" unique_id=176689780]
+scale = Vector2(0.7, 0.7)
+texture = SubResource("AtlasTexture_ledge")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Terrain/Ledge3" unique_id=1885817174]
+position = Vector2(0, -14)
+shape = SubResource("RectangleShape2D_ledge")
+
+[node name="Ledge4" type="StaticBody2D" parent="Terrain" unique_id=1363845781]
+position = Vector2(810, 530)
+
+[node name="Sprite2D" type="Sprite2D" parent="Terrain/Ledge4" unique_id=1943379027]
+scale = Vector2(0.7, 0.7)
+texture = SubResource("AtlasTexture_ledge")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Terrain/Ledge4" unique_id=2138432466]
+position = Vector2(0, -14)
+shape = SubResource("RectangleShape2D_ledge")
+
+[node name="Ledge5" type="StaticBody2D" parent="Terrain" unique_id=366680652]
+position = Vector2(970, 550)
+
+[node name="Sprite2D" type="Sprite2D" parent="Terrain/Ledge5" unique_id=605068158]
+scale = Vector2(0.7, 0.7)
+texture = SubResource("AtlasTexture_ledge")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Terrain/Ledge5" unique_id=1488609343]
+position = Vector2(0, -14)
+shape = SubResource("RectangleShape2D_ledge")
+
+[node name="EndFloor" type="StaticBody2D" parent="Terrain" unique_id=1859479663]
+position = Vector2(1080, 570)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Terrain/EndFloor" unique_id=353284411]
+position = Vector2(0, -2)
+shape = SubResource("RectangleShape2D_end")
+
+[node name="FloorTileLeft" type="Sprite2D" parent="Terrain/EndFloor" unique_id=2064422033]
+position = Vector2(-96, -2)
+scale = Vector2(3, 1)
+texture = SubResource("AtlasTexture_floor")
+
+[node name="FloorTileRight" type="Sprite2D" parent="Terrain/EndFloor" unique_id=591185581]
+position = Vector2(0, -2)
+scale = Vector2(3, 1)
+texture = SubResource("AtlasTexture_floor")
+
+[node name="FloorTileEnd" type="Sprite2D" parent="Terrain/EndFloor" unique_id=660137975]
+position = Vector2(96, -2)
+scale = Vector2(3, 1)
+texture = SubResource("AtlasTexture_floor")
+
+[node name="Spikes1" parent="Terrain" unique_id=748918194 instance=ExtResource("4_spikes")]
+position = Vector2(350, 514)
+
+[node name="Spikes2" parent="Terrain" unique_id=1063329199 instance=ExtResource("4_spikes")]
+position = Vector2(665, 484)
+
+[node name="Character" parent="." unique_id=64742495 instance=ExtResource("2_character")]
+position = Vector2(72, 526)
+
+[node name="ExitFlag" parent="." unique_id=1515114452 instance=ExtResource("3_flag")]
+position = Vector2(1080, 520)

@@ -11,13 +11,14 @@ config_version=5
 [application]
 
 config/name="EUNY"
-run/main_scene="uid://dch6sbcdc5q5h"
+run/main_scene="uid://briqi7johq7nc"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.png"
 
 [autoload]
 
 PauseMenu="*res://scenes/GUI/menu.tscn"
+MusicManager="*res://scenes/GUI/music_manager.tscn"
 
 [display]
 

@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://0xu40g03gjx"]
 
-[ext_resource type="Script" path="res://scripts/pause_menu.gd" id="1_pause_menu"]
+[ext_resource type="FontFile" uid="uid://cticaqcrw36jx" path="res://assets/fonts/Minecraft.ttf" id="1_lpdhj"]
+[ext_resource type="AudioStreamMP3" path="res://assets/sounds/pause_resume.mp3" id="2_pause"]
 
-[node name="Menu" type="Control" unique_id=983322104]
-visible = false
+[node name="Menu" type="PauseMenu" unique_id=983322104]
 process_mode = 3
 layout_mode = 3
 anchors_preset = 15
@@ -11,13 +11,11 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_pause_menu")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=457650921]
 visible = false
 
 [node name="MarginContainer" type="MarginContainer" parent="CanvasLayer" unique_id=669209620]
-layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -35,6 +33,7 @@ alignment = 1
 layout_mode = 2
 focus_neighbor_top = NodePath("../Salir")
 focus_neighbor_bottom = NodePath("../Reiniciar")
+theme_override_fonts/font = ExtResource("1_lpdhj")
 text = "Jugar
 "
 
@@ -42,12 +41,14 @@ text = "Jugar
 layout_mode = 2
 focus_neighbor_top = NodePath("../Jugar")
 focus_neighbor_bottom = NodePath("../Salir")
+theme_override_fonts/font = ExtResource("1_lpdhj")
 text = "Reiniciar"
 
 [node name="Salir" type="Button" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=256249845]
 layout_mode = 2
 focus_neighbor_top = NodePath("../Reiniciar")
 focus_neighbor_bottom = NodePath("../Jugar")
+theme_override_fonts/font = ExtResource("1_lpdhj")
 text = "Salir
 "
 
@@ -56,7 +57,11 @@ layout_mode = 2
 
 [node name="Label" type="Label" parent="CanvasLayer/MarginContainer/VBoxContainer2" unique_id=1988520833]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("1_lpdhj")
 theme_override_font_sizes/font_size = 40
 text = "Pause"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="PauseResumeAudio" type="AudioStreamPlayer" parent="." unique_id=983322105]
+stream = ExtResource("2_pause")
