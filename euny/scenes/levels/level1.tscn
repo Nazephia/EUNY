@@ -84,24 +84,4 @@ texture = ExtResource("10_5ntmo")
 position = Vector2(150, 549)
 shape = SubResource("RectangleShape2D_n3khc")
 
-[node name="MenuHelp" type="Control" parent="." index="4" unique_id=161994818]
-layout_mode = 3
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="MarginContainer" type="MarginContainer" parent="MenuHelp" index="0" unique_id=1830275736]
-layout_mode = 0
-offset_left = 110.0
-offset_top = 245.0
-offset_right = 524.0
-offset_bottom = 434.0
-
-[node name="VBoxContainer" type="VBoxContainer" parent="MenuHelp/MarginContainer" index="0" unique_id=988779823]
-layout_mode = 2
-
-[node name="Label" type="Label" parent="MenuHelp/MarginContainer/VBoxContainer" index="0" unique_id=1606358914]
-layout_mode = 2
-text = "EUNY"
-
 [editable path="WallsLayer/FallingFloor"]
